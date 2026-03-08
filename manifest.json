@@ -1,0 +1,29 @@
+{
+  "identifier": "com.nexion.official.script-runner",
+  "name": "Script Runner",
+  "version": "1.0.0",
+  "description": "Auto-discover project scripts from package.json, Makefile, and Cargo.toml — run them from the Command Palette.",
+  "author": "Nexion",
+  "main": "main.js",
+  "icon": "icon.png",
+  "activationEvents": [
+    "onStartup"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "scripts.discover",
+        "title": "Scripts: Discover Project Scripts"
+      },
+      {
+        "id": "scripts.list",
+        "title": "Scripts: List All"
+      }
+    ]
+  },
+  "permissions": [
+    "terminal.send",
+    "filesystem.read",
+    "process.spawn"
+  ]
+}
